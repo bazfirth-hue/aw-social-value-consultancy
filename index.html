@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Punchy, procurement-focused website copy rewrite for AW Social Value Consultancy - hero, services, credibility and CTA sections ready to drop into the site builder.">
+<title>AW Social Value Consultancy — Website Copy Rewrite</title>
+<style>
+  :root{
+    --ink:#14213D;
+    --ink-soft:#2A3A5C;
+    --paper:#FAF9F5;
+    --paper-raised:#F1EFE7;
+    --brass:#A87C2E;
+    --brass-bright:#C89B4A;
+    --slate:#5B6472;
+    --moss:#4B6355;
+    --rule:#D8D3C4;
+    --hero-bg: var(--ink);
+    --hero-fg: var(--paper);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --ink:#0B1526;
+      --ink-soft:#16233D;
+      --paper:#EDE9DF;
+      --paper-raised:#182238;
+      --brass:#D4A855;
+      --brass-bright:#E6C078;
+      --slate:#A7ADB8;
+      --moss:#8FAE9A;
+      --rule:#2E3A55;
+      --hero-bg:#070D18;
+      --hero-fg:#EDE9DF;
+    }
+  }
+  :root[data-theme="dark"]{
+    --ink:#0B1526; --ink-soft:#16233D; --paper:#EDE9DF; --paper-raised:#182238;
+    --brass:#D4A855; --brass-bright:#E6C078; --slate:#A7ADB8; --moss:#8FAE9A;
+    --rule:#2E3A55; --hero-bg:#070D18; --hero-fg:#EDE9DF;
+  }
+  :root[data-theme="light"]{
+    --ink:#14213D; --ink-soft:#2A3A5C; --paper:#FAF9F5; --paper-raised:#F1EFE7;
+    --brass:#A87C2E; --brass-bright:#C89B4A; --slate:#5B6472; --moss:#4B6355;
+    --rule:#D8D3C4; --hero-bg:var(--ink); --hero-fg:var(--paper);
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family: -apple-system, "Segoe UI", ui-sans-serif, "Helvetica Neue", Arial, sans-serif;
+    font-size:17px;
+    line-height:1.6;
+  }
+  .serif{ font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif; }
+  .mono{ font-family: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace; }
+
+  .label{
+    font-family: ui-monospace, "Cascadia Mono", "SF Mono", Consolas, monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--brass);
+    display:flex;
+    align-items:center;
+    gap:0.6em;
+  }
+  .label::before{
+    content:"";
+    width:1.4em;
+    height:1px;
+    background:var(--brass);
+    display:inline-block;
+  }
+
+  .shell{
+    display:grid;
+    grid-template-columns: 240px minmax(0,1fr);
+    gap:0;
+    max-width:1180px;
+    margin:0 auto;
+  }
+  @media (max-width: 860px){
+    .shell{ grid-template-columns: 1fr; }
+    nav.rail{ position:static; border-right:none; border-bottom:1px solid var(--rule); padding-bottom:1.5rem; }
+  }
+
+  nav.rail{
+    position:sticky;
+    top:0;
+    align-self:start;
+    padding: 2.5rem 1.5rem 2rem 0;
+    border-right:1px solid var(--rule);
+    height:100vh;
+    overflow-y:auto;
+  }
+  nav.rail .doc-title{
+    font-family: Georgia, serif;
+    font-weight:700;
+    font-size:1.02rem;
+    line-height:1.3;
+    color:var(--ink);
+    margin-bottom:0.3rem;
+  }
+  nav.rail .doc-sub{
+    font-size:0.82rem;
+    color:var(--slate);
+    margin-bottom:2rem;
+  }
+  nav.rail ol{
+    list-style:none;
+    margin:0; padding:0;
+    display:flex; flex-direction:column; gap:0.15rem;
+  }
+  nav.rail a{
+    display:flex;
+    gap:0.7em;
+    align-items:baseline;
+    text-decoration:none;
+    color:var(--ink-soft);
+    padding:0.45rem 0.4rem;
+    border-radius:2px;
+    font-size:0.88rem;
+  }
+  nav.rail a:hover, nav.rail a:focus-visible{ background:var(--paper-raised); color:var(--brass); outline:none; }
+  nav.rail .tag{
+    font-family: ui-monospace, monospace;
+    font-size:0.72rem;
+    color:var(--brass);
+    min-width:1.3em;
+  }
+
+  main{ padding: 2.5rem 2.5rem 6rem 2.5rem; min-width:0; }
+  @media (max-width: 860px){ main{ padding: 2rem 1.25rem 4rem; } }
+
+  .note{
+    background:var(--paper-raised);
+    border:1px solid var(--rule);
+    border-left:3px solid var(--brass);
+    padding:1rem 1.2rem;
+    font-size:0.92rem;
+    color:var(--slate);
+    margin-bottom:3rem;
+    border-radius:2px;
+  }
+  .note strong{ color:var(--ink); }
+
+  section{ padding: 3.2rem 0; border-bottom:1px solid var(--rule); }
+  section:last-of-type{ border-bottom:none; }
+
+  .sec-head{ display:flex; align-items:baseline; gap:1rem; margin-bottom:1.6rem; }
+  .sec-head .tag{
+    font-family: ui-monospace, monospace;
+    font-size:0.85rem;
+    color:var(--brass);
+    border:1px solid var(--brass);
+    padding:0.15rem 0.5rem;
+    border-radius:2px;
+    flex:none;
+  }
+
+  h1,h2,h3{ font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif; text-wrap:balance; margin:0; }
+
+  /* HERO */
+  .hero{
+    background:var(--hero-bg);
+    color:var(--hero-fg);
+    padding:3.4rem 2.6rem;
+    border-radius:4px;
+    margin-bottom:0.5rem;
+  }
+  .hero .label{ color:var(--brass-bright); margin-bottom:1.4rem; }
+  .hero .label::before{ background:var(--brass-bright); }
+  .hero h1{ font-size:2.5rem; line-height:1.12; font-weight:700; margin-bottom:1.1rem; max-width:14ch; }
+  .hero p{ font-size:1.12rem; max-width:52ch; color:#D9D5C8; margin-bottom:2rem; }
+  :root[data-theme="light"] .hero p, body:not([data-theme]) .hero p{ }
+  .cta-row{ display:flex; gap:1rem; flex-wrap:wrap; align-items:center; }
+  .btn{
+    font-family: inherit;
+    font-size:0.95rem;
+    font-weight:600;
+    padding:0.85rem 1.5rem;
+    border-radius:2px;
+    text-decoration:none;
+    display:inline-block;
+    letter-spacing:0.01em;
+  }
+  .btn-primary{ background:var(--brass-bright); color:var(--ink); border:1px solid var(--brass-bright); }
+  .btn-ghost{ background:transparent; color:var(--hero-fg); border:1px solid rgba(250,249,245,0.35); }
+
+  p{ color:var(--ink-soft); max-width:62ch; }
+  .lede{ font-size:1.15rem; color:var(--ink); font-weight:500; max-width:56ch; margin-bottom:1.2rem; }
+
+  h2.h-title{ font-size:1.7rem; font-weight:700; max-width:22ch; color:var(--ink); }
+
+  .stack > * + *{ margin-top:1rem; }
+
+  blockquote{
+    margin:1.8rem 0 0 0;
+    padding:1.1rem 1.4rem;
+    border-left:3px solid var(--moss);
+    background:var(--paper-raised);
+    font-family:Georgia, serif;
+    font-style:italic;
+    color:var(--ink);
+    max-width:56ch;
+    border-radius:2px;
+  }
+
+  /* SERVICES LEDGER */
+  .ledger{ display:flex; flex-direction:column; }
+  .ledger-item{
+    display:grid;
+    grid-template-columns: 2.6rem 1fr;
+    gap:1.2rem;
+    padding:1.6rem 0;
+    border-top:1px solid var(--rule);
+  }
+  .ledger-item:last-child{ border-bottom:1px solid var(--rule); }
+  .ledger-num{ font-family: ui-monospace, monospace; color:var(--brass); font-size:0.95rem; padding-top:0.2rem; }
+  .ledger-item h3{ font-size:1.2rem; color:var(--ink); margin-bottom:0.2rem; font-weight:700; }
+  .ledger-item .promise{ color:var(--brass); font-family:Georgia, serif; font-style:italic; font-size:1.02rem; margin-bottom:0.7rem; display:block; }
+  .ledger-item ul{ margin:0; padding-left:1.1rem; color:var(--ink-soft); }
+  .ledger-item li{ margin-bottom:0.35rem; }
+  .ledger-item li strong{ color:var(--ink); }
+
+  /* WHY US */
+  .why-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:1.4rem; margin-top:1.6rem; }
+  @media (max-width:640px){ .why-grid{ grid-template-columns:1fr; } }
+  .why-card{ background:var(--paper-raised); border:1px solid var(--rule); border-radius:3px; padding:1.3rem 1.4rem; }
+  .why-card p{ font-size:0.95rem; margin:0; color:var(--ink-soft); }
+  .why-card .k{ font-family:ui-monospace,monospace; font-size:0.72rem; color:var(--moss); letter-spacing:0.08em; text-transform:uppercase; display:block; margin-bottom:0.5rem; }
+
+  /* CLOSER */
+  .closer{
+    background:var(--ink);
+    color:var(--paper);
+    border-radius:4px;
+    padding:3rem 2.6rem;
+    text-align:left;
+  }
+  .closer h2{ color:var(--paper); font-size:1.9rem; max-width:20ch; margin-bottom:1rem; }
+  .closer p{ color:#D9D5C8; max-width:52ch; margin-bottom:1.8rem; }
+  .closer .btn-primary{ background:var(--brass-bright); color:var(--ink); border-color:var(--brass-bright); }
+  .closer .fine{ margin-top:1rem; font-size:0.82rem; color:var(--slate); }
+
+  /* BANNERS */
+  .banner-strip{ display:flex; flex-direction:column; gap:0; }
+  .banner{
+    padding:1.3rem 0;
+    border-top:1px solid var(--rule);
+    display:flex;
+    align-items:center;
+    gap:1rem;
+    font-family:Georgia, serif;
+    font-size:1.15rem;
+    color:var(--ink);
+  }
+  .banner:last-child{ border-bottom:1px solid var(--rule); }
+  .banner .n{ font-family:ui-monospace,monospace; font-size:0.8rem; color:var(--brass); flex:none; }
+
+  table.layout-notes{ width:100%; border-collapse:collapse; margin-top:1.4rem; }
+  table.layout-notes th, table.layout-notes td{ text-align:left; padding:0.7rem 0.9rem 0.7rem 0; border-bottom:1px solid var(--rule); font-size:0.92rem; vertical-align:top; }
+  table.layout-notes th{ font-family:ui-monospace,monospace; text-transform:uppercase; font-size:0.72rem; letter-spacing:0.08em; color:var(--brass); }
+  .notes-wrap{ overflow-x:auto; }
+
+  footer.doc-footer{ padding:2.5rem 0 0; color:var(--slate); font-size:0.82rem; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="rail" aria-label="Document sections">
+    <div class="doc-title">AW Social Value<br>Consultancy</div>
+    <div class="doc-sub">Website copy rewrite — drop-in ready</div>
+    <ol>
+      <li><a href="#note"><span class="tag">·</span> Read first</a></li>
+      <li><a href="#hero"><span class="tag">A</span> Hero section</a></li>
+      <li><a href="#pain"><span class="tag">B</span> Pain &amp; solution</a></li>
+      <li><a href="#services"><span class="tag">C</span> Core services</a></li>
+      <li><a href="#why"><span class="tag">D</span> Why us</a></li>
+      <li><a href="#closer"><span class="tag">E</span> Final CTA</a></li>
+      <li><a href="#banners"><span class="tag">F</span> Value-prop banners</a></li>
+      <li><a href="#layout"><span class="tag">G</span> Layout notes</a></li>
+    </ol>
+  </nav>
+
+  <main>
+
+    <div id="note" class="note">
+      <strong>A note before you use this:</strong> the live site at awsocialvalueconsultancy.co.uk renders its content client-side, so it couldn't be scraped for a line-by-line critique — only the page title ("Delivering Measurable Social Value") was retrievable. Everything below is built from your brief plus standard positioning for elite UK social value consultancies (PPN 06/20, National TOMs, Social Value Portal). If you paste the current copy in, I'll sharpen this against it directly — worth doing before you ship.
+    </div>
+
+    <section id="hero">
+      <div class="sec-head"><span class="tag">A</span><span class="label">Hero — above the fold</span></div>
+      <div class="hero">
+        <div class="label">For Bid Directors, Procurement Heads &amp; CSR Leads</div>
+        <h1>Turn Social Value Into Your Unfair Advantage.</h1>
+        <p>We build, deliver and evidence Social Value strategies that satisfy PPN&nbsp;06/20 and score maximum marks — for businesses chasing public sector work and public bodies that can't afford to get it wrong. No fluff. No box-ticking. Just measurable impact and a bid-winning narrative that survives audit.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Secure Your Competitive Edge</a>
+          <a class="btn btn-ghost" href="#">See How the Scoring Works</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pain">
+      <div class="sec-head"><span class="tag">B</span><span class="label">The problem, then the fix</span></div>
+      <h2 class="h-title">Every tender you lose to a weak Social Value section is money left on the table.</h2>
+      <div class="stack" style="margin-top:1.4rem;">
+        <p class="lede">Social Value is worth up to 10% of the marks on most public sector tenders — sometimes more. Get it wrong, and no amount of price or quality can save the bid.</p>
+        <p>Most businesses treat it as an afterthought: a page of generic pledges bolted on the night before submission. Evaluators read hundreds of these. They spot boilerplate in seconds — and they mark it down.</p>
+        <p>Then, if you win, the real problem starts. You've promised outcomes you now have to deliver, measure and report on for the life of the contract — usually with no system, no evidence trail, and no one in-house who actually understands the National TOMs framework or the Social Value Portal.</p>
+        <blockquote>That's where we come in.</blockquote>
+      </div>
+
+      <div style="margin-top:2.6rem;">
+        <h2 class="h-title">We turn compliance into your competitive edge.</h2>
+        <p style="margin-top:0.9rem;">AW Social Value Consultancy builds the strategy, writes the bid narrative, sets up the measurement framework, and keeps you audit-ready long after the contract's signed. One team, one system, zero scramble.</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="sec-head"><span class="tag">C</span><span class="label">Core services — reframed for outcomes</span></div>
+      <h2 class="h-title">Five ways we put points on the board.</h2>
+
+      <div class="ledger" style="margin-top:1rem;">
+        <div class="ledger-item">
+          <div class="ledger-num">01</div>
+          <div>
+            <h3>Bid &amp; Tender Social Value Writing</h3>
+            <span class="promise">Score maximum marks, every time.</span>
+            <ul>
+              <li><strong>Bid-specific narratives</strong> written to the exact evaluation criteria — not recycled boilerplate.</li>
+              <li><strong>Quantified commitments</strong> your delivery team can actually stand behind.</li>
+              <li><strong>Evaluator's-eye view</strong> of how Social Value responses get scored, weighted and challenged.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ledger-item">
+          <div class="ledger-num">02</div>
+          <div>
+            <h3>Social Value Strategy &amp; TOMs Framework Design</h3>
+            <span class="promise">Turn vague promises into a measurable system.</span>
+            <ul>
+              <li><strong>Bespoke framework</strong> mapped to the National TOMs (or your sector-specific measures) from day one.</li>
+              <li><strong>Clear ownership and targets</strong> — not a policy document that sits in a drawer.</li>
+              <li><strong>Built to flex</strong> across multiple contracts and frameworks without starting from scratch each time.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ledger-item">
+          <div class="ledger-num">03</div>
+          <div>
+            <h3>Impact Measurement &amp; Reporting</h3>
+            <span class="promise">Evidence that survives audit — and wins the re-bid.</span>
+            <ul>
+              <li><strong>Social Value Portal &amp; MAC-calculator-ready</strong> reporting, built for scrutiny.</li>
+              <li><strong>Live tracking</strong> against committed outcomes, not a year-end guess.</li>
+              <li><strong>A verified impact record</strong> that becomes your strongest evidence in the next tender.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ledger-item">
+          <div class="ledger-num">04</div>
+          <div>
+            <h3>Social Value Training &amp; Embedding</h3>
+            <span class="promise">Build a team that doesn't need us forever.</span>
+            <ul>
+              <li><strong>Practical training</strong> for bid, delivery and account teams — not a generic CSR webinar.</li>
+              <li><strong>In-house capability</strong> to write, deliver and evidence Social Value without outside help.</li>
+              <li><strong>A culture shift</strong> from compliance task to genuine commercial advantage.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="ledger-item">
+          <div class="ledger-num">05</div>
+          <div>
+            <h3>Community &amp; Delivery Partner Brokering</h3>
+            <span class="promise">Real delivery partners, not a spreadsheet of good intentions.</span>
+            <ul>
+              <li><strong>Vetted connections</strong> to charities, social enterprises and training providers who can actually deliver what you've promised.</li>
+              <li><strong>Partnerships structured for evidence</strong>, not just goodwill.</li>
+              <li><strong>Local relevance built in</strong> — because "local" is scored too.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="sec-head"><span class="tag">D</span><span class="label">Why us — credibility</span></div>
+      <h2 class="h-title">We're not a PR agency with a purpose slide. We're procurement specialists obsessed with impact.</h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <span class="k">Specialist, not generalist</span>
+          <p>Deep, current expertise in PPN 06/20, the National TOMs framework and the Social Value Portal — not generic CSR consulting stretched to fit.</p>
+        </div>
+        <div class="why-card">
+          <span class="k">We write to the scorecard</span>
+          <p>We understand tender evaluation from the inside, not just from a marketing brief — so we write to how assessors actually score.</p>
+        </div>
+        <div class="why-card">
+          <span class="k">Evidence-first</span>
+          <p>Every commitment we help you make is measurable, trackable and defensible under audit — protecting you from clawback and reputational risk.</p>
+        </div>
+        <div class="why-card">
+          <span class="k">One team, start to finish</span>
+          <p>Bid, delivery and reporting handled by the same team, so nothing gets lost between the people who wrote the promise and the people who keep it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="closer">
+      <div class="sec-head"><span class="tag">E</span><span class="label">Final call to action</span></div>
+      <div class="closer">
+        <h2>Your next tender has a Social Value section. Let's make sure it wins.</h2>
+        <p>Book a free 20-minute Social Value Audit. We'll look at your last tender response, show you exactly where you lost marks, and tell you — straight — what it would take to fix it. No obligation, no jargon, no hard sell.</p>
+        <a class="btn btn-primary" href="#">Book Your Free Social Value Audit</a>
+        <div class="fine">One call. Twenty minutes. Straight answers — even if that answer is "you don't need us."</div>
+      </div>
+    </section>
+
+    <section id="banners">
+      <div class="sec-head"><span class="tag">F</span><span class="label">Value-prop banners / section dividers</span></div>
+      <div class="banner-strip">
+        <div class="banner"><span class="n">01</span> Compliance is the floor. We build you the ceiling.</div>
+        <div class="banner"><span class="n">02</span> TOMs aren't a tick-box. They're a scorecard you can win.</div>
+        <div class="banner"><span class="n">03</span> Impact you can prove beats impact you can promise.</div>
+        <div class="banner"><span class="n">04</span> PPN 06/20 isn't going away. Neither is your advantage.</div>
+      </div>
+    </section>
+
+    <section id="layout">
+      <div class="sec-head"><span class="tag">G</span><span class="label">Layout &amp; visual hierarchy notes</span></div>
+      <div class="notes-wrap">
+        <table class="layout-notes">
+          <tr><th>Where</th><th>Change</th><th>Why it matters</th></tr>
+          <tr>
+            <td>Services section</td>
+            <td>Replace generic 3-column icon cards with a numbered "ledger" list — bold outcome lead-in, then proof bullets.</td>
+            <td>Reads as evidence, not decoration. Matches a compliance-and-evidence brand rather than a soft CSR one.</td>
+          </tr>
+          <tr>
+            <td>Hero</td>
+            <td>Add a thin stat strip directly under the fold: e.g. "% of tender marks Social Value now carries," "frameworks supported," "years evaluating tenders."</td>
+            <td>Numbers signal authority faster than adjectives. Even indicative ranges outperform "trusted by leading organisations."</td>
+          </tr>
+          <tr>
+            <td>Imagery</td>
+            <td>Drop generic stock photos (hands planting trees, diverse team around a laptop). Use real evidence artifacts — a redacted TOMs scorecard, a marked-up bid excerpt, a reporting dashboard.</td>
+            <td>Positions the firm as technically rigorous, not a feel-good PR shop — directly supports the "Why Us" differentiation.</td>
+          </tr>
+          <tr>
+            <td>Testimonials</td>
+            <td>Swap a soft quote carousel for quantified case snapshots: contract value, sector, marks scored, before/after.</td>
+            <td>Procurement audiences trust numbers over sentiment. A quote says "nice." A number says "proven."</td>
+          </tr>
+          <tr>
+            <td>CTAs sitewide</td>
+            <td>One primary CTA colour and one primary action ("Book Your Free Social Value Audit") repeated consistently. Kill competing secondary buttons.</td>
+            <td>Every extra choice on the page is friction. Decision-makers should see one obvious next step, always.</td>
+          </tr>
+          <tr>
+            <td>Navigation</td>
+            <td>Add "Sectors" or "Frameworks We Cover" (PPN 06/20, National TOMs, MAC calculator, Social Value Portal) as its own nav item.</td>
+            <td>Bid Directors search for these terms directly — surfacing them in nav and SEO copy captures high-intent traffic.</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+
+    <footer class="doc-footer">Prepared for drop-in use — swap bracketed specifics (stats, contract examples, framework names) for verified figures before publishing.</footer>
+
+  </main>
+</div>
+</body>
+</html>
